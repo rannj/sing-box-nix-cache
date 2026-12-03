@@ -1,8 +1,8 @@
 {
   "owner": "reF1nd",
   "repo": "sing-box",
-  "version": "1.15.0-alpha.15",
-  "rev": "9a4ee7e6bdd918bcd6faedf64ce468a78dc87321",
-  "srcHash": "sha256-pHhrtbktnrkduPqN39u6gr9iUI0eyXetq93tkQsDZO4=",
-  "vendorHash": "sha256-kQ+42QBbScT6ubIj/rrI3WCzR+qgv2F2sLWpjEPtKLk="
+  "version": "1.15.0-alpha.16",
+  "rev": "38dec1103d443182bcd5a28080ab9366df76761c",
+  "srcHash": "sha256-psmjbVxZ3nmlRbbWmPjoe2X+ImpGsa6uSx4U6FX3r44=",
+  "vendorHash": "sha256-fTF+OWnBr8cDZ94xKAR977Fs1z2fBbbC0IGQto7ITwI="
 }
