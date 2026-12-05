@@ -1,8 +1,8 @@
 {
-  "owner": "reF1nd",
+  "owner": "CHIZI-0618",
   "repo": "sing-box",
-  "version": "1.15.0-alpha.16",
-  "rev": "38dec1103d443182bcd5a28080ab9366df76761c",
-  "srcHash": "sha256-psmjbVxZ3nmlRbbWmPjoe2X+ImpGsa6uSx4U6FX3r44=",
-  "vendorHash": "sha256-fTF+OWnBr8cDZ94xKAR977Fs1z2fBbbC0IGQto7ITwI="
+  "version": "1.15.0-alpha.15",
+  "rev": "2516bb9d1a46fd6987fc6d3e693beb62ef4fa3c1",
+  "srcHash": "sha256-sJ5eQqV6ywyEGfVp6MhIGOcPBKEVCYy7GkpY1db3opg=",
+  "vendorHash": "sha256-kQ+42QBbScT6ubIj/rrI3WCzR+qgv2F2sLWpjEPtKLk="
 }
