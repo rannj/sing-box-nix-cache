@@ -1,8 +1,8 @@
 {
   "owner": "MiChongs",
   "repo": "sing-box",
-  "version": "1.15.0-alpha.16",
-  "rev": "eab2fc12413105fab5ee7c57fbf9ea9e0d5174e4",
-  "srcHash": "sha256-AIgHI3NCIQHKksT0WR4/Htg7NNmBQiMSKAlt1SSqEGQ=",
-  "vendorHash": "sha256-At4UMt5OPTbPVYeNGWDGExn/Ovzc9daTXg4LgEC8o40="
+  "version": "1.15.0-beta.1",
+  "rev": "2941ca39a0feb18290d9215ca9f216e7b7bf557b",
+  "srcHash": "sha256-JAbn5V1UzuE1z+UDOqE6v3M8y69pEQ8Bv/f7Wsklvfk=",
+  "vendorHash": "sha256-nBmunGD3qX5fdOyZ+jHN5lw7onJHgq3GLTRoYCPmoLo="
 }
